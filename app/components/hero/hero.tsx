@@ -97,9 +97,9 @@ export default function Hero() {
                             data-blast-granularity="char"
                             className="text-right text-foreground font-black uppercase leading-[0.88] tracking-[-0.06em] text-[clamp(3.1rem,13vw,5.2rem)]"
                         >
-                            Roman
+                            Carl
                             <br />
-                            Caseres
+                            Joseph
                         </div>
                     </HeroEnterBlock>
 
@@ -132,7 +132,7 @@ export default function Hero() {
 
                     <HeroEnterBlock drift="right">
                         <div className="text-right text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/55">
-                            Design &amp; code by Roman
+                            Design &amp; code by Carl
                         </div>
                     </HeroEnterBlock>
                 </HeroMotionRoot>
@@ -192,9 +192,9 @@ export default function Hero() {
                                 data-blast-granularity="char"
                                 className="text-foreground font-black uppercase leading-[0.88] tracking-[-0.05em] text-[clamp(3.4rem,6.7vw,6.4rem)] md:text-right"
                             >
-                                Roman
+                                Carl
                                 <br />
-                                Caseres
+                                Joseph
                             </div>
 
                             <div className="mt-8 text-[10px] font-mono uppercase tracking-[0.26em] text-foreground/55 md:text-right">
@@ -238,7 +238,7 @@ export default function Hero() {
                                     </div>
 
                                     <div className="mt-10 text-left text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/55">
-                                        Design &amp; code by Roman
+                                        Design &amp; code by Carl
                                     </div>
                                 </div>
                             </div>

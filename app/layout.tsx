@@ -20,25 +20,25 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://romancaseres.cloud";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://carljoseph.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Roman Caseres | Software Developer",
-  description: "Roman Caseres is a software developer with a passion for building web applications.",
+  title: "Carl Joseph | Software Developer",
+  description: "Carl Joseph is a software developer with a passion for building web applications.",
   icons: {
-    icon: "/DevByRoman.png",
+    icon: "/DevByCarl.png",
   },
   openGraph: {
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
-    images: "/DevByRoman.png",
+    title: "Carl Joseph | Software Developer",
+    description: "Carl Joseph is a software developer with a passion for building web applications.",
+    images: "/DevByCarl.png",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
-    images: ["/DevByRoman.png"],
+    title: "Carl Joseph | Software Developer",
+    description: "Carl Joseph is a software developer with a passion for building web applications.",
+    images: ["/DevByCarl.png"],
   },
 };
 

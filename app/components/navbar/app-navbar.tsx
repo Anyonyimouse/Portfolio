@@ -373,7 +373,7 @@ export default function AppNavbar() {
     useEffect(() => {
         const fetchStars = async () => {
             try {
-                const response = await fetch("https://api.github.com/repos/mano-sudo/portfolio-v3");
+                const response = await fetch("https://api.github.com/repos/Anyonyimouse/portfolio");
                 if (!response.ok) return;
                 const data = (await response.json()) as { stargazers_count?: number };
                 if (typeof data.stargazers_count === "number") {
@@ -720,7 +720,7 @@ export default function AppNavbar() {
                 {/* Left - Logo */}
                 <Link href="/" aria-label="Go to home" className="inline-flex min-w-0 shrink items-center">
                     <span className={`${topTextClass} truncate font-semibold leading-[0.88] tracking-[-0.03em] text-[clamp(0.65rem,3.2vw,0.95rem)] sm:text-[clamp(0.72rem,1.35vw,0.95rem)]`}>
-                        DevByRoman
+                        CarlJoseph
                     </span>
                 </Link>
 
@@ -880,7 +880,7 @@ export default function AppNavbar() {
                         </div>
 
                         <Link
-                            href="https://github.com/mano-sudo/portfolio-v3"
+                            href="https://github.com/Anyonyimouse/portfolio"
                             target="_blank"
                             rel="noopener noreferrer"
                             className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 transition-colors sm:gap-2 sm:px-2.5 ${topButtonClass}`}
