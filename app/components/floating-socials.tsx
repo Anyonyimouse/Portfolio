@@ -70,7 +70,7 @@ export default function FloatingSocials() {
         },
         {
             name: "Email",
-            href: "mailto:anyonyimouse@gmail.com",
+            href: "mailto:carljosephberino.business@gmail.com",
             icon: (
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <rect width="20" height="16" x="2" y="4" rx="2" />
@@ -82,9 +82,8 @@ export default function FloatingSocials() {
 
     return (
         <div
-            className={`fixed right-6 top-1/2 -translate-y-1/2 z-50 hidden xl:flex flex-col gap-4 transition-all duration-500 ${
-                visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8 pointer-events-none"
-            }`}
+            className={`fixed right-6 top-1/2 -translate-y-1/2 z-50 hidden xl:flex flex-col gap-4 transition-all duration-500 ${visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8 pointer-events-none"
+                }`}
         >
             {socials.map((social) => (
                 <a

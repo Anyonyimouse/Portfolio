@@ -64,7 +64,7 @@ export default function Hero() {
                         </div>
                         <HeroInteractivePortrait frameClassName="w-full aspect-video">
                             <Image
-                                src="/heropic.svg"
+                                src="/heropic.jpg"
                                 alt="Portrait"
                                 width={1200}
                                 height={675}
@@ -79,14 +79,14 @@ export default function Hero() {
                     <HeroEnterBlock drift="right">
                         <div className="text-right">
                             <p className="text-[11px] font-mono uppercase tracking-[0.22em] text-foreground/72">
-                                Building fast, clean web apps
+                                Building web apps &amp; IT solutions
                                 <br />
-                                for real users.
+                                for real-world impact.
                             </p>
                             <div className="mt-2 text-[10px] font-mono uppercase tracking-[0.24em] text-foreground/55">
-                                Open for freelance / full-time
+                                Open for roles / projects
                                 <br />
-                                Based in Quezon City, PH
+                                Based in Bulacan, PH
                             </div>
                         </div>
                     </HeroEnterBlock>
@@ -118,9 +118,9 @@ export default function Hero() {
                                 <div className="text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/70">
                                     I based in
                                     <br />
-                                    Quezon City,
+                                    Bulacan, PH
                                     <br />
-                                    Passionate in architect &amp; UI
+                                    Passionate in Web &amp; IT Support
                                 </div>
                             </div>
                         </div>
@@ -176,14 +176,14 @@ export default function Hero() {
                         <HeroEnterBlock className="col-span-12 md:col-span-5 md:order-2" drift="right">
                             <div className="mb-8 max-w-104 md:ml-auto md:text-right">
                                 <p className="text-[11px] font-mono uppercase tracking-[0.22em] text-foreground/72">
-                                    Building fast, clean web apps
+                                    Building web apps &amp; IT solutions
                                     <br />
-                                    for real users.
+                                    for real-world impact.
                                 </p>
                                 <div className="mt-3 text-[10px] font-mono uppercase tracking-[0.24em] text-foreground/55">
-                                    Open for freelance / full-time
+                                    Open for roles / projects
                                     <br />
-                                    Based in Quezon City, PH
+                                    Based in Bulacan, PH
                                 </div>
                             </div>
 
@@ -211,7 +211,7 @@ export default function Hero() {
                                 <div className="w-full max-w-[720px]">
                                     <HeroInteractivePortrait frameClassName="w-full aspect-16/6">
                                         <Image
-                                            src="/heropic.svg"
+                                            src="/heropic.jpg"
                                             alt="Portrait"
                                             width={1600}
                                             height={600}
@@ -230,9 +230,9 @@ export default function Hero() {
                                             <div className="text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/70">
                                                 I based in
                                                 <br />
-                                                Quezon City,
+                                                Bulacan, PH
                                                 <br />
-                                                Passionate in architect &amp; UI
+                                                Passionate in Web &amp; IT Support
                                             </div>
                                         </div>
                                     </div>

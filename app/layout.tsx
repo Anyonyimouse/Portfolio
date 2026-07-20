@@ -24,20 +24,20 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Carl Joseph | Software Developer",
-  description: "Carl Joseph is a software developer with a passion for building web applications.",
+  title: "Carl Joseph Berino | IT Professional & Developer",
+  description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
   icons: {
     icon: "/DevByCarl.png",
   },
   openGraph: {
-    title: "Carl Joseph | Software Developer",
-    description: "Carl Joseph is a software developer with a passion for building web applications.",
+    title: "Carl Joseph Berino | IT Professional & Developer",
+    description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
     images: "/DevByCarl.png",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Carl Joseph | Software Developer",
-    description: "Carl Joseph is a software developer with a passion for building web applications.",
+    title: "Carl Joseph Berino | IT Professional & Developer",
+    description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
     images: ["/DevByCarl.png"],
   },
 };

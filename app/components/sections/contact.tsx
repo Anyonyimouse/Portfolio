@@ -22,7 +22,7 @@ export default function Contact() {
 
     const copyEmail = (e: React.MouseEvent) => {
         e.preventDefault();
-        navigator.clipboard.writeText("anyonyimouse@gmail.com");
+        navigator.clipboard.writeText("carljosephberino.business@gmail.com");
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
     };
@@ -64,7 +64,7 @@ export default function Contact() {
 
         // Hover effect for email card using GSAP
         const emailCard = emailRef.current;
-        if(emailCard) {
+        if (emailCard) {
             emailCard.addEventListener("mouseenter", () => {
                 gsap.to(emailCard, { scale: 1.02, duration: 0.3, ease: "power2.out" });
                 gsap.to(".email-icon", { x: 5, y: -5, duration: 0.3 }); // slightly move arrow
@@ -85,7 +85,7 @@ export default function Contact() {
 
             <div className="max-w-[1920px] mx-auto px-4 sm:px-6 md:px-12 lg:px-20 relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
-                    
+
                     {/* Left Column: Heading & Context */}
                     <div className="space-y-12">
                         <div className="space-y-2 overflow-hidden">
@@ -108,13 +108,13 @@ export default function Contact() {
 
                         <div className="space-y-8 max-w-md">
                             <p className="contact-content text-lg text-foreground/65 leading-relaxed font-light">
-                                Have a project in mind? Looking for a partner to help build your next big idea? 
+                                Have a project in mind? Looking for a partner to help build your next big idea?
                                 I'm always open to discussing new opportunities and challenges.
                             </p>
 
                             <div className="contact-content flex gap-4">
                                 {socialLinks.map((link) => (
-                                    <a 
+                                    <a
                                         key={link.name}
                                         href={link.url}
                                         className="group flex items-center justify-center w-12 h-12 rounded-full border border-border bg-muted/30 hover:bg-foreground hover:border-transparent transition-all duration-300"
@@ -129,9 +129,9 @@ export default function Contact() {
 
                     {/* Right Column: Interactive Email Card */}
                     <div className="w-full h-full flex flex-col justify-center lg:pt-12">
-                        <a 
+                        <a
                             ref={emailRef}
-                            href="mailto:anyonyimouse@gmail.com"
+                            href="mailto:carljosephberino.business@gmail.com"
                             className="email-card group relative block w-full h-[300px] lg:h-[400px] overflow-hidden bg-transparent border-t border-border hover:border-foreground/50 transition-colors duration-500 pt-8 sm:pt-12"
                         >
                             <div className="relative h-full flex flex-col justify-between z-10 px-2 sm:px-0">
@@ -147,11 +147,11 @@ export default function Contact() {
                                 <div>
                                     <span className="text-xs uppercase tracking-[0.2em] text-foreground/45 mb-4 block">Drop me a line</span>
                                     <h3 className="flex flex-col text-xl sm:text-3xl md:text-4xl lg:text-3xl xl:text-4xl 2xl:text-5xl font-black uppercase text-foreground mb-8 leading-[0.9]">
-                                        <span>anyonyimouse</span>
+                                        <span>carljosephberino.business</span>
                                         <span className="text-foreground/50">@gmail.com</span>
                                     </h3>
-                                    
-                                    <button 
+
+                                    <button
                                         onClick={copyEmail}
                                         className="inline-flex items-center gap-3 text-sm uppercase tracking-wider text-foreground/50 hover:text-foreground transition-all group/btn"
                                     >

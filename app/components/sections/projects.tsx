@@ -21,7 +21,7 @@ if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
 }
 
-const FEATURED_COUNT = 4;
+const FEATURED_COUNT = 5;
 const DESKTOP_MQ = "(min-width: 1024px)";
 
 function categoryLabel(project: Project): string {

@@ -7,32 +7,19 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const experiences = [
     {
-        title: "Junior Developer",
-        company: "SOCIA ph",
+        title: "IT Intern",
+        company: "Knowles Training Institute (Humonics Department)",
         location: "Philippines",
-        period: "2025 - Present",
-        description: "Contributing to the development of enterprise-grade solutions using modern full-stack architectures. Collaborating with cross-functional teams to deliver high-quality code, optimized database schemas, and scalable microservices.",
+        period: "2024",
+        description: "Contributed to internal software rollouts and technical workspace support, ensuring strict alignment with team data protocols and safety guidelines while troubleshooting workstation hardware and network issues.",
         achievements: [
-            "Actively contributing to production-level codebases as a Junior Developer",
-            "Working on scalable solutions within the SOCIA ecosystem using Laravel and Next.js",
-            "Collaborating with senior engineers to implement containerized workflows with Docker"
+            "Built and deployed 'FlipMatch', an interactive web-based memory card application in React",
+            "Designed, launched, and customized a personal portfolio website utilizing WordPress and Elementor",
+            "Diagnosed and resolved workstation hardware and network connectivity issues, reducing operational downtime",
+            "Supported technical workspaces and software rollouts under team data safety compliance standards"
         ],
-        tech: ["React", "TypeScript", "Laravel", "Node", "Next", "Postgres", "Docker", "MySQL"]
+        tech: ["React", "WordPress", "Elementor", "Hardware Troubleshooting", "Network Admin", "Preventive Maintenance"]
     },
-    {
-        title: "Lead Developer (Innovation Award Winner)",
-        company: "Synergy 2025 Conference",
-        location: "University Tech Showcase",
-        period: "2024 - 2025",
-        description: "Developed an advanced Water Quality Monitoring System using IoT technology. The project features real-time analysis, mobile app integration, and environmental monitoring with 95% data accuracy.",
-        achievements: [
-            "Won 'Best Research Paper' at Synergy 2025 Conference",
-            "Developed a cross-platform Flutter app for real-time visualization",
-            "Implemented REST APIs and alert systems using Firebase",
-            "Developed ML algorithms for water quality prediction"
-        ],
-        tech: ["Flutter", "ESP32", "Firebase", "IoT", "Machine Learning", "REST API"]
-    }
 ];
 
 export default function Experience() {

@@ -51,11 +51,13 @@ npm run dev
  #Anyoninyimouse
 
  - https://github.com/Anyonyimouse/portfolio
- - baguhin ang name ng portfolio
- - baguhin ang decription
- - baguhin ang tech stack
- - baguhin ang work showcase / work related
- - change all the social links
- - change all the recognition and milestone
- - change the testimonials/ if wala then wag muna gamitin gawin ko muna syang pang abang
+
+ -what is the function of message
+ -set up supabase
+ -re link social media links
+    *X
+    *Instagram
+    *Email
+
+-fix yung gmail account di nag ssend ayaw mag direct 
  

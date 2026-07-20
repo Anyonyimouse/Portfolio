@@ -3,7 +3,7 @@
 import { useGSAP } from "@/app/hooks/useGSAP";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Code, Trophy, Zap } from "lucide-react";
+import { Code, Award, Zap, ShieldCheck } from "lucide-react";
 import { useRef } from "react";
 
 if (typeof window !== "undefined") {
@@ -12,32 +12,32 @@ if (typeof window !== "undefined") {
 
 const achievements = [
     {
-        icon: Trophy,
-        title: "Best Research Paper Award",
-        description: "Won 'Best Research Paper' at Synergy 2025 Conference for Water Quality Monitoring System",
-        year: "2025",
-        category: "Recognition"
+        icon: ShieldCheck,
+        title: "Computer Systems Servicing NC II",
+        description: "National Certificate II in Computer Systems Servicing, validating technical IT and systems administration competency.",
+        year: "2023",
+        category: "TESDA CSS"
     },
     {
         icon: Code,
-        title: "Production Deliveries",
-        description: "Delivered multiple production projects within 6 months, contributing to real-world systems and dashboards",
-        year: "2025",
-        category: "Milestone"
-    },
-    {
-        icon: Code,
-        title: "Production Code Contributions",
-        description: "Actively contributing to enterprise-grade solutions using Laravel, Next.js, and modern full-stack architectures",
-        year: "2025",
-        category: "Technical"
+        title: "JP Morgan Python Certification",
+        description: "Completed JP Morgan Python Programming Certification, verifying clean code design and programming logic fundamentals.",
+        year: "2022",
+        category: "Programming"
     },
     {
         icon: Zap,
-        title: "IoT & ML Innovation",
-        description: "Developed advanced Water Quality Monitoring System with 95% data accuracy using IoT and Machine Learning",
-        year: "2024",
-        category: "Innovation"
+        title: "Electrical Installation & Maintenance NC III",
+        description: "National Certificate III in Electrical Installation and Maintenance, certifying advanced industrial electrical systems and safety compliance.",
+        year: "2021",
+        category: "TESDA EIM"
+    },
+    {
+        icon: Zap,
+        title: "Electrical Installation & Maintenance NC II",
+        description: "National Certificate II in Electrical Installation and Maintenance, certifying structural electrical wiring and circuit diagnostics.",
+        year: "2021",
+        category: "TESDA EIM"
     }
 ];
 
@@ -102,12 +102,12 @@ export default function Achievements() {
             <div className="max-w-[1920px] mx-auto px-6 md:px-12 lg:px-20 xl:px-32">
                 {/* Header */}
                 <div className="achievements-header mb-10 md:mb-14 lg:mb-16">
-                    <span className="text-[10px] uppercase tracking-[0.3em] font-mono text-foreground/45 mb-3 block">Achievements</span>
+                    <span className="text-[10px] uppercase tracking-[0.3em] font-mono text-foreground/45 mb-3 block">Certifications</span>
                     <h2 className="text-3xl md:text-5xl lg:text-7xl font-black text-foreground uppercase leading-[0.9] tracking-tighter italic mb-4">
-                        Recognition & Milestones
+                        Professional Credentials
                     </h2>
                     <p className="text-foreground/55 text-sm md:text-lg italic leading-relaxed max-w-2xl">
-                        A focused set of highlights that represent impact, delivery, and innovation.
+                        A certified set of credentials verifying competence in IT systems, software development, and electrical automation.
                     </p>
                 </div>
 

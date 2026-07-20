@@ -7,6 +7,7 @@ import ScrollSection from "./components/scroll-section";
 
 const Marquee = dynamic(() => import("./components/sections/marquee"));
 const Stats = dynamic(() => import("./components/sections/stats"));
+const Experience = dynamic(() => import("./components/sections/experience"));
 const Projects = dynamic(() => import("./components/sections/projects"));
 const Skills = dynamic(() => import("./components/sections/skills"));
 const Achievements = dynamic(() => import("./components/sections/achievements"));
@@ -32,7 +33,9 @@ export default function Home() {
         <Stats />
       </ScrollSection>
       
-      {/* <ScrollSection><Experience /></ScrollSection> */}
+      <ScrollSection>
+        <Experience />
+      </ScrollSection>
       <ScrollSection>
         <Projects />
       </ScrollSection>
