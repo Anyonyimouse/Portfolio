@@ -99,7 +99,7 @@ export default function Testimonials() {
                                     </div>
                                     
                                     <p className="text-lg md:text-xl text-foreground/80 leading-relaxed font-light mb-8">
-                                        "{testimonial.content}"
+                                        &quot;{testimonial.content}&quot;
                                     </p>
                                 </div>
 

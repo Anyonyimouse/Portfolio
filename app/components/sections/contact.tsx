@@ -140,6 +140,9 @@ export default function Contact() {
                                     <a
                                         key={link.name}
                                         href={link.url}
+                                        onClick={(e) => {
+                                            if (link.url === "#") e.preventDefault();
+                                        }}
                                         data-blast-controls="1"
                                         className="group flex items-center justify-center w-12 h-12 rounded-full border border-border bg-muted/30 hover:bg-foreground hover:border-transparent transition-all duration-300 pointer-events-auto"
                                         aria-label={link.name}

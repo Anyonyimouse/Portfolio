@@ -102,6 +102,9 @@ export default function Footer() {
                             <a
                                 key={link.name}
                                 href={link.url}
+                                onClick={(e) => {
+                                    if (link.url === "#") e.preventDefault();
+                                }}
                                 className="group p-2 rounded-full border border-border bg-muted/40 hover:bg-muted hover:border-foreground/25 transition-all duration-300"
                                 aria-label={link.name}
                             >
