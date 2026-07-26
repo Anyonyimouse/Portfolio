@@ -245,9 +245,10 @@ export function HeroInteractivePortrait({
 }
 
 const STACK_LINKS = [
-    { label: "Next.js", href: "/projects" },
-    { label: "TypeScript", href: "/projects" },
-    { label: "UI systems", href: "/#contact" },
+    { label: "React", href: "/projects" },
+    // { label: "PHP", href: "/projects" },
+    // { label: "Python", href: "/projects" },
+    { label:"WordPress", href:"/projects"},
 ] as const;
 
 export function HeroTechChips(): React.JSX.Element {

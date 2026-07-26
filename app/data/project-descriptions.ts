@@ -3,20 +3,16 @@
  * Kept separate from the main project list so detail routing and static generation stay predictable.
  */
 export const PROJECT_DESCRIPTIONS: Readonly<Record<string, string>> = {
-    "attendance-monitoring-system":
-        "A web-based attendance monitoring system with real-time time-in/time-out logging, admin controls, and automated attendance reporting.",
-    "outfit-haven-ecommerce-platform":
-        "A modern e-commerce platform for local fashion brands in the Philippines with dynamic storefront experiences and secure order handling.",
-    "burger-ka-samen-ordering-system":
-        "A full-stack burger ordering platform with customer cart and checkout plus an admin dashboard for products, orders, and users.",
-    "omnichannel-ecommerce-analytics-system":
-        "A full-stack omnichannel platform integrating Shopee, Lazada, TikTok Shop, and Shopify for centralized analytics and operations.",
-    "enterprise-ecommerce-crm-hris-finance-ess":
-        "A multi-module enterprise platform centralizing CRM, HRIS, Finance, and ESS with real-time communication and operational analytics.",
-    "electronic-medical-record-system":
-        "A full-stack EMR platform for digitized patient record management, consultation tracking, and usage analytics.",
-    "car-dealership-trading-loan-management":
-        "A full-stack car dealership platform with customer application landing pages and admin tools for loans, leads, and role-based operations.",
+    "research-quest-lms":
+        "A gamified Learning Management System designed to help students master Practical Research through interactive RPG-style quiz battles, teacher progress insights, and an AI quest generator.",
+    "guim-logistics-truck-monitoring":
+        "A real-time transport fleet scheduling and truck location tracking app combining mobile client applications with Google Maps integrations.",
+    "smart-water-alarm":
+        "A physical, sensor-driven automatic water level monitoring and alarm alert hardware prototype designed for industrial safety and prevention.",
+    "flipmatch-memory-game":
+        "An interactive memory card matching web application developed using React, featuring responsive design layout principles and clean, reliable state management.",
+    "wordpress-portfolio":
+        "A custom responsive personal portfolio website designed and deployed using WordPress and Elementor to implement mobile optimizations.",
 };
 
 export function getProjectDescription(slug: string): string | undefined {

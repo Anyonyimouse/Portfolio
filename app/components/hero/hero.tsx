@@ -64,13 +64,12 @@ export default function Hero() {
                         </div>
                         <HeroInteractivePortrait frameClassName="w-full aspect-video">
                             <Image
-                                src="/heropic.svg"
+                                src="/heropic.jpg"
                                 alt="Portrait"
                                 width={1200}
                                 height={675}
                                 sizes="100vw"
-                                priority
-                                fetchPriority="high"
+                                loading="eager"
                                 className="h-full w-full object-cover"
                             />
                         </HeroInteractivePortrait>
@@ -79,14 +78,14 @@ export default function Hero() {
                     <HeroEnterBlock drift="right">
                         <div className="text-right">
                             <p className="text-[11px] font-mono uppercase tracking-[0.22em] text-foreground/72">
-                                Building fast, clean web apps
+                                Building web apps &amp; IT solutions
                                 <br />
-                                for real users.
+                                for real-world impact.
                             </p>
                             <div className="mt-2 text-[10px] font-mono uppercase tracking-[0.24em] text-foreground/55">
-                                Open for freelance / full-time
+                                Open for roles / projects
                                 <br />
-                                Based in Quezon City, PH
+                                Based in Bulacan, PH
                             </div>
                         </div>
                     </HeroEnterBlock>
@@ -97,9 +96,9 @@ export default function Hero() {
                             data-blast-granularity="char"
                             className="text-right text-foreground font-black uppercase leading-[0.88] tracking-[-0.06em] text-[clamp(3.1rem,13vw,5.2rem)]"
                         >
-                            Roman
+                            Carl
                             <br />
-                            Caseres
+                            Joseph
                         </div>
                     </HeroEnterBlock>
 
@@ -118,9 +117,9 @@ export default function Hero() {
                                 <div className="text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/70">
                                     I based in
                                     <br />
-                                    Quezon City,
+                                    Bulacan, PH
                                     <br />
-                                    Passionate in architect &amp; UI
+                                    Passionate in Web &amp; IT Support
                                 </div>
                             </div>
                         </div>
@@ -132,7 +131,7 @@ export default function Hero() {
 
                     <HeroEnterBlock drift="right">
                         <div className="text-right text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/55">
-                            Design &amp; code by Roman
+                            Design &amp; code by Carl
                         </div>
                     </HeroEnterBlock>
                 </HeroMotionRoot>
@@ -176,14 +175,14 @@ export default function Hero() {
                         <HeroEnterBlock className="col-span-12 md:col-span-5 md:order-2" drift="right">
                             <div className="mb-8 max-w-104 md:ml-auto md:text-right">
                                 <p className="text-[11px] font-mono uppercase tracking-[0.22em] text-foreground/72">
-                                    Building fast, clean web apps
+                                    Building web apps &amp; IT solutions
                                     <br />
-                                    for real users.
+                                    for real-world impact.
                                 </p>
                                 <div className="mt-3 text-[10px] font-mono uppercase tracking-[0.24em] text-foreground/55">
-                                    Open for freelance / full-time
+                                    Open for roles / projects
                                     <br />
-                                    Based in Quezon City, PH
+                                    Based in Bulacan, PH
                                 </div>
                             </div>
 
@@ -192,9 +191,9 @@ export default function Hero() {
                                 data-blast-granularity="char"
                                 className="text-foreground font-black uppercase leading-[0.88] tracking-[-0.05em] text-[clamp(3.4rem,6.7vw,6.4rem)] md:text-right"
                             >
-                                Roman
+                                Carl
                                 <br />
-                                Caseres
+                                Joseph
                             </div>
 
                             <div className="mt-8 text-[10px] font-mono uppercase tracking-[0.26em] text-foreground/55 md:text-right">
@@ -211,13 +210,12 @@ export default function Hero() {
                                 <div className="w-full max-w-[720px]">
                                     <HeroInteractivePortrait frameClassName="w-full aspect-16/6">
                                         <Image
-                                            src="/heropic.svg"
+                                            src="/heropic.jpg"
                                             alt="Portrait"
                                             width={1600}
                                             height={600}
                                             sizes="(max-width: 768px) 100vw, 640px"
-                                            priority
-                                            fetchPriority="high"
+                                            loading="eager"
                                             className="h-full w-full object-cover"
                                         />
                                     </HeroInteractivePortrait>
@@ -230,15 +228,15 @@ export default function Hero() {
                                             <div className="text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/70">
                                                 I based in
                                                 <br />
-                                                Quezon City,
+                                                Bulacan, PH
                                                 <br />
-                                                Passionate in architect &amp; UI
+                                                Passionate in Web &amp; IT Support
                                             </div>
                                         </div>
                                     </div>
 
                                     <div className="mt-10 text-left text-[10px] font-mono uppercase tracking-[0.28em] text-foreground/55">
-                                        Design &amp; code by Roman
+                                        Design &amp; code by Carl
                                     </div>
                                 </div>
                             </div>

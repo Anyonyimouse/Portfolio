@@ -4,6 +4,19 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import {
+    Wrench,
+    Network,
+    Settings,
+    Cpu,
+    Layers,
+    ShieldCheck,
+    Terminal,
+    Binary,
+    FileCode,
+    Globe,
+    LineChart
+} from "lucide-react";
 
 if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
@@ -11,24 +24,39 @@ if (typeof window !== "undefined") {
 
 const techStacks = [
     {
-        label: "Frontend",
-        items: ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"],
-        iconDir: "/images/frontend",
+        label: "Web Dev",
+        items: [
+            { name: "React", icon: "/images/frontend/React.svg" },
+            { name: "PHP", icon: "/images/backend/PHP.svg" },
+            { name: "JavaScript", icon: "/images/frontend/JavaScript.svg" },
+            { name: "TypeScript", icon: "/images/frontend/TypeScript.svg" },
+            { name: "Next.js", icon: "/images/frontend/Next.js.svg" },
+            { name: "WordPress", lucide: Globe },
+            { name: "Tailwind CSS", icon: "/images/frontend/Tailwind CSS.svg" },
+        ],
     },
     {
         label: "Backend",
-        items: ["Node.js", "Laravel", "PHP"],
-        iconDir: "/images/backend",
+        items: [
+            { name: "Node.js", icon: "/images/backend/Node.js.svg" },
+            { name: "Express.js", icon: "/images/backend/ExpressJS.svg" },
+            { name: "PHP", icon: "/images/backend/PHP.svg" },
+        ],
     },
     {
         label: "Database",
-        items: ["MySQL", "PostgresSQL", "MongoDB"],
-        iconDir: "/images/database",
+        items: [
+            { name: "SQL Server", icon: "/images/database/MySQL.svg" },
+            { name: "PostgreSQL", icon: "/images/database/PostgresSQL.svg" },
+
+        ],
     },
     {
         label: "Tools",
-        items: ["Git", "Docker"],
-        iconDir: "/images/tools",
+        items: [
+            { name: "Git", icon: "/images/tools/Git.svg" },
+            { name: "Docker", icon: "/images/tools/Docker.svg" },
+        ],
     },
 ];
 
@@ -137,18 +165,13 @@ export default function Stats() {
                             About
                         </h2>
                         <p className="stats-anim max-w-full text-[0.9375rem] leading-relaxed text-foreground/70 wrap-anywhere sm:max-w-lg sm:text-base md:text-lg">
-                            Full-Stack Developer with a BS in Information Technology, experienced in building scalable web
-                            applications using React, TypeScript, Next.js, Laravel, and Node.js. Skilled in RESTful APIs,
-                            MySQL, and responsive user interfaces.
+                            Information Technology student with internship experience in web development, IT support, and hardware troubleshooting. Skilled in React, PHP, Python, SQL, and system maintenance.
                         </p>
                         <p className="stats-anim max-w-full text-[0.8125rem] leading-relaxed text-foreground/55 wrap-anywhere sm:max-w-lg sm:text-sm md:text-base">
-                            Led mobile development for an award-winning real-time flood monitoring system (Best Research
-                            Paper 2025). Experienced in full-stack development for enterprise and healthcare applications,
-                            building dashboards, analytics, and role-based systems.
+                            Experienced in developing web applications, supporting technical operations, and resolving hardware and network issues. During my internship at Knowles Training Institute (Humonics Department), I built and deployed the 'FlipMatch' memory card game using React and assisted in maintaining local workstations.
                         </p>
                         <p className="stats-anim max-w-full text-[0.8125rem] leading-relaxed text-foreground/55 wrap-anywhere sm:max-w-lg sm:text-sm md:text-base">
-                            Passionate about clean code, problem-solving, and collaboration, with a focus on delivering
-                            high-performance, user-centered applications.
+                            Bachelor of Science in Information Technology Graduate at College of Our Lady of Mercy (2022 — 2026), specializing in Web Development,App Development and Network Administration.
                         </p>
                     </div>
 
@@ -170,20 +193,24 @@ export default function Stats() {
                                         <div className="flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-x-3 sm:gap-y-2 md:gap-4">
                                             {group.items.map((item) => (
                                                 <div
-                                                    key={item}
+                                                    key={item.name}
                                                     className="tech-anim flex min-w-0 max-w-full flex-wrap items-center gap-x-1.5 gap-y-0.5 sm:gap-x-2 sm:gap-y-0 sm:gap-3 pr-1 sm:pr-2 md:pr-3"
-                                                    title={item}
+                                                    title={item.name}
                                                 >
-                                                    <Image
-                                                        src={`${group.iconDir}/${item}.svg`}
-                                                        alt={item}
-                                                        width={40}
-                                                        height={40}
-                                                        sizes="(max-width: 400px) 24px, (max-width: 640px) 28px, (max-width: 1024px) 32px, 40px"
-                                                        className="opacity-100 size-6 min-[400px]:size-7 sm:size-8 md:size-9 lg:size-10 shrink-0"
-                                                    />
+                                                    {item.icon ? (
+                                                        <Image
+                                                            src={item.icon}
+                                                            alt={item.name}
+                                                            width={40}
+                                                            height={40}
+                                                            sizes="(max-width: 400px) 24px, (max-width: 640px) 28px, (max-width: 1024px) 32px, 40px"
+                                                            className="opacity-100 size-6 min-[400px]:size-7 sm:size-8 md:size-9 lg:size-10 shrink-0"
+                                                        />
+                                                    ) : item.lucide ? (
+                                                        <item.lucide className="text-foreground/75 size-6 min-[400px]:size-7 sm:size-8 md:size-9 lg:size-10 shrink-0 stroke-[1.5]" />
+                                                    ) : null}
                                                     <span className="min-w-0 max-w-full font-mono text-[10px] uppercase leading-snug tracking-wide text-foreground/60 wrap-break-word min-[400px]:text-[11px] sm:text-xs sm:tracking-wider sm:whitespace-nowrap sm:break-normal md:text-sm">
-                                                        {item}
+                                                        {item.name}
                                                     </span>
                                                 </div>
                                             ))}

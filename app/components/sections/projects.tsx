@@ -21,7 +21,7 @@ if (typeof window !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
 }
 
-const FEATURED_COUNT = 4;
+const FEATURED_COUNT = 5;
 const DESKTOP_MQ = "(min-width: 1024px)";
 
 function categoryLabel(project: Project): string {
@@ -137,7 +137,6 @@ const ProjectsDesktopGallery = memo(function ProjectsDesktopGallery({
                                             fill
                                             sizes="(max-width: 1024px) 100vw, 65vw"
                                             className="object-cover object-center"
-                                            priority={index === 0}
                                         />
                                     </div>
                                     <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-black/20 via-transparent to-black/5" />
@@ -458,7 +457,6 @@ export default function Projects() {
                                             fill
                                             sizes="100vw"
                                             className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
-                                            priority={index === 0}
                                         />
                                         <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-black/15 via-transparent to-transparent" />
                                     </div>
@@ -531,7 +529,7 @@ export default function Projects() {
                                                 alt=""
                                                 width={160}
                                                 height={90}
-                                                loading="eager"
+                                                loading="lazy"
                                                 decoding="async"
                                                 draggable={false}
                                                 className="pointer-events-none absolute inset-0 z-10 h-full w-full object-cover"

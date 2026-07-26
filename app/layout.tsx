@@ -12,33 +12,35 @@ import CollaborativeCursors from "./components/collaborative-cursors";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  preload: false,
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  preload: false,
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://romancaseres.cloud";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://carljoseph.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Roman Caseres | Software Developer",
-  description: "Roman Caseres is a software developer with a passion for building web applications.",
+  title: "Carl Joseph Berino | IT Professional & Developer",
+  description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
   icons: {
-    icon: "/DevByRoman.png",
+    icon: "/DevByCarl.png",
   },
   openGraph: {
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
-    images: "/DevByRoman.png",
+    title: "Carl Joseph Berino | IT Professional & Developer",
+    description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
+    images: "/DevByCarl.png",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
-    images: ["/DevByRoman.png"],
+    title: "Carl Joseph Berino | IT Professional & Developer",
+    description: "Carl Joseph G. Berino is an Information Technology professional and developer specializing in Web Development, IT Infrastructure, and Automation Systems.",
+    images: ["/DevByCarl.png"],
   },
 };
 
