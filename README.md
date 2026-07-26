@@ -48,16 +48,5 @@ npm run dev
 
 
 
- #Anyoninyimouse
 
- - https://github.com/Anyonyimouse/portfolio
-
- -what is the function of message
- -set up supabase
- -re link social media links
-    *X
-    *Instagram
-    *Email
-
--fix yung gmail account di nag ssend ayaw mag direct 
  

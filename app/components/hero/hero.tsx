@@ -69,8 +69,7 @@ export default function Hero() {
                                 width={1200}
                                 height={675}
                                 sizes="100vw"
-                                priority
-                                fetchPriority="high"
+                                loading="eager"
                                 className="h-full w-full object-cover"
                             />
                         </HeroInteractivePortrait>
@@ -216,8 +215,7 @@ export default function Hero() {
                                             width={1600}
                                             height={600}
                                             sizes="(max-width: 768px) 100vw, 640px"
-                                            priority
-                                            fetchPriority="high"
+                                            loading="eager"
                                             className="h-full w-full object-cover"
                                         />
                                     </HeroInteractivePortrait>

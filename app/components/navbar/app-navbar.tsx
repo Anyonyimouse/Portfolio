@@ -136,6 +136,16 @@ type DbChatMessageRow = {
     country_code?: string | null;
 };
 
+function getSupabaseEnv() {
+    const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const key =
+        process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ??
+        process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ??
+        process.env.NEXT_PUBLIC_SUPABASE_KEY;
+    if (!url || !key) return null;
+    return { url, key };
+}
+
 export default function AppNavbar() {
     const { resolvedTheme, setTheme } = useTheme();
     const pathname = usePathname();
@@ -394,9 +404,8 @@ export default function AppNavbar() {
         const client = supabaseRef.current;
         if (!client) return;
 
-        const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-        const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-        if (!url || !key) return;
+        const env = getSupabaseEnv();
+        if (!env) return;
 
         const presenceKey = getOrCreatePresenceSessionKey();
         const channel = client.channel("portfolio-navbar-presence", {
@@ -427,9 +436,9 @@ export default function AppNavbar() {
 
     useEffect(() => {
         const loadMessages = async () => {
-            const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-            const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-            if (!url || !key) return;
+            const env = getSupabaseEnv();
+            if (!env) return;
+            const { url, key } = env;
 
             const selectWithoutCountry = "id,username,message,created_at";
             const selectWithCountry = `${selectWithoutCountry},country_code`;
@@ -550,9 +559,9 @@ export default function AppNavbar() {
         const hh = now.getHours() % 12 || 12;
         const mm = now.getMinutes().toString().padStart(2, "0");
         const suffix = now.getHours() >= 12 ? "PM" : "AM";
-        const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-        const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-        if (url && key) {
+        const env = getSupabaseEnv();
+        if (env) {
+            const { url, key } = env;
             const cc =
                 countryCodeRef.current ??
                 detectCountryCodeFromTimeZone() ??
